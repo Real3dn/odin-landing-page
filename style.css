@@ -1,0 +1,147 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto;
+    color: white;
+}
+
+.header
+{
+    display: flex;
+    background-color: #1F2937;
+    justify-content: center;
+    gap: 250px;
+    padding: 15px;
+    margin-bottom: auto;
+}
+.header .logo
+{
+    font-size:48px;
+}
+.section1
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:50px;
+    background-color: #1F2937;
+    gap: 250px;
+}
+.texts
+{
+    display: flex;
+    flex-direction: column;
+}
+.textbig
+{
+    font-size: 36px;
+    font-weight: bold;
+}
+.textsmol
+{
+    font-size: 16px;
+}
+.texts button
+{
+    background-color: blue;
+    color: white;
+    align-self: flex-start;
+    padding: 15px;
+    margin: 30px;
+}
+
+.section2
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 40px;
+}
+.section2 .headinfo
+{
+    font-size: 22px;
+    font-weight: 600;
+    color: black;
+}
+.cards
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: black;
+}
+
+.section3
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-style: italic;
+    background-color: grey;
+    color: white;
+    padding: 100px;
+}
+.whosaidwhat
+{
+    font-weight: 700;
+    font-size: 14px;
+    align-items: flex-end;
+}
+.whatsaidwho
+{
+    font-weight: 50;
+    font-size: 24px;
+}
+
+.section4
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    background-color: blue;
+    color: white;
+    padding: 100px;
+
+}
+.section4 div
+{
+    display: flex;
+    flex-direction: column;
+}
+.call
+{
+    font-weight: 800;
+    color: white;
+}
+.moreinfo
+{
+    font-weight: 75;
+    color: grey;
+    font-size: 4px;
+}
+.section4 button
+{
+    background-color: blue;
+    border: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer
+{
+    display: flex;
+    background-color:#1F2937;
+    margin-top: auto;
+    justify-content: center;
+    color: white;
+    align-items: center;
+    font-size: 26px;
+    padding: 50px;
+    flex-shrink: 0;
+}
